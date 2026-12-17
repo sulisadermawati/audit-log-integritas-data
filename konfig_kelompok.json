@@ -1,0 +1,30 @@
+{
+  "kelompok": 1,
+  "anggota": [
+    [
+      "Sulisa Dermawati Br Sinulingga",
+      "25031554012"
+    ],
+    [
+      "Denielson Javier Latuparissa",
+      "25031554065"
+    ],
+    [
+      "Sonnya Gratia Plena Leo",
+      "25031554138"
+    ]
+  ],
+  "konfig": {
+    "seed": 1077,
+    "n_entri": 5000,
+    "ukuran_batch": 512,
+    "algoritma_ttd": "ed25519",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "0dd4926c",
+  "algoritma_ttd": "ed25519"
+}
